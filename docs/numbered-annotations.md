@@ -141,7 +141,7 @@ Generate a new ID for a new numbered annotation or another purpose requiring an 
 
 - When planning to delete text, source code, or one or more files, treat every numbered-annotation defining occurrence and reference within the content to be deleted as planned for deletion. Apply all applicable instructions to those deletions. Consider applicable swaps before adding consequential deletions of references.
 
-- If the projected change would delete a numbered annotation's defining occurrence while leaving any references:
+- If the projected change would delete a numbered annotation's defining occurrence while leaving any references, and the change is not a conversion to its non-numbered form:
   - If one or more references not planned for deletion use the exact `applies` form, ask for permission to swap the defining occurrence with one such reference. If multiple eligible references exist, ask me which one to use. For purposes of the projected state, swapping means that the selected reference location becomes the defining occurrence and the old defining location becomes an `applies` reference subject to the originally planned deletion. Incorporate any approved swap into the projected state and re-evaluate all applicable instructions.
   - If no such reference exists, ask for permission to include deletion of all remaining references in the planned change set.
 
